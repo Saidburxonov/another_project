@@ -1,0 +1,669 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Ubuntu", sans-serif;
+    box-sizing: border-box;
+}
+
+.doda {
+    display: flex;
+    align-items: center;
+    border: 1px solid black;
+    width: 820px;
+    height: 35px;
+    border-radius: 15px;
+    justify-content: center;
+    font-size: 10px;
+    margin: 50px;
+    padding: 15px;
+}
+
+.bola {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    font-size: 15px;
+
+}
+
+.bola i {
+    color: gray;
+    font-size: 25px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: row-reverse;
+    color: white;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+
+
+.b {
+    font-family: "Ubuntu", sans-serif;
+    margin-top: 150px;
+    margin-left: 270px;
+    background-color: white;
+    border-radius: 25px;
+    height: 300px;
+    width: 950px;
+}
+
+.d {
+    font-size: 28px;
+    padding-left: 30px;
+}
+
+.d h1 {
+    color: rgb(94, 94, 237);
+}
+
+.bobokalon {
+    font-family: "Noto Serif", serif;
+    background-image: url("rasm.jpg");
+    width: 100%;
+    height: 740px;
+    border: none;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.bolim {
+    margin: 100px;
+    text-align: center;
+    font-size: 20px;
+}
+
+.bolim h1 {
+    margin-top: 20px;
+}
+
+.bolim2 h1 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.bolim3 h1 {
+    text-align: center;
+    margin: 100px;
+}
+
+.pros {
+    box-shadow: 0px 0px 50px lightgray;
+    width: 400px;
+    height: 250px;
+    border-radius: 20px;
+}
+
+.pros i {
+    background-color: lightblue;
+    border-radius: 10px;
+    color: blue;
+    padding: 10px;
+    margin: 25px;
+    font-size: 35px;
+}
+
+
+.yozuv {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.partner {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 20px;
+    box-shadow: 0px 0px 50px lightgray;
+    width: 250px;
+    color: rgb(75, 74, 74);
+}
+
+.t {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.s {
+    height: 315;
+    width: 256px;
+    margin: 10px;
+    padding: 15px;
+}
+
+.p {
+    display: flex;
+    color: grey;
+}
+
+.l {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.m {
+    display: flex;
+}
+
+.ketmaket {
+    display: flex;
+    justify-content: center;
+}
+
+.s {
+    border-radius: 25px;
+}
+
+.s:hover {
+    box-shadow: 5px 5px 50px gray;
+    transition: 0.5s;
+    transform: translate(0px, -40px);
+}
+
+.bolim3 i {
+    color: rgb(158, 158, 158);
+}
+
+.bolim3 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.bolim3 button {
+    border: 1px solid black;
+    border-radius: 25px;
+    width: 90px;
+    padding: 10px;
+    margin-left: 48%;
+    margin-bottom: 20px;
+}
+
+.bolim4 {
+    height: 719px;
+    width: 100%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url(./0f0b30db214ad0a7eeb36d7067f592a53ec16c89.png);
+
+}
+
+.bolim4 h1 {
+    color: white;
+    padding: 100px;
+    font-size: 60px;
+}
+
+hr {
+    margin: 50px;
+}
+
+.ichi p {
+    color: white;
+    font-size: 30px;
+}
+
+.ichi2 img {
+    height: 240px;
+    width: 184px;
+    border-radius: 16px;
+}
+
+.ortasi {
+    display: flex;
+    justify-content: space-around;
+}
+
+.ichi button {
+    border: 1px solid white;
+    background-color: white;
+    border-radius: 25px;
+    font-size: 20px;
+    width: 150px;
+    padding: 15px;
+}
+
+.q {
+    color: white;
+    font-size: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.ichi2 {
+    border-radius: 25px;
+    height: 277px;
+}
+
+.ichi2:hover {
+    box-shadow: 5px 5px 50px black;
+    transition: 0.5s;
+    transform: translate(0px, -40px);
+}
+
+.tugash {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 100px;
+}
+
+.tanlash i {
+    border: 1px solid black;
+    border-radius: 5px;
+    height: 30px;
+    width: 35px;
+    padding-top: 8px;
+    font-size: 18px;
+}
+
+.ch1 {
+    display: flex;
+    gap: 10px;
+    font-size: 18px;
+    color: gray;
+}
+
+.aa {
+    padding: 20px;
+    font-size: 14px;
+}
+
+.ch img {
+    border-radius: 24px;
+}
+
+.ch {
+    border: none;
+    border-radius: 24px;
+    height: 500px;
+    width: 352px;
+    box-shadow: 5px 5px 50px rgb(201, 201, 201);
+}
+
+.ch:hover {
+    box-shadow: 5px 5px 50px black;
+    transition: 0.5s;
+    transform: translate(0px, -40px);
+}
+
+.bb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 30px;
+    color: blue;
+}
+
+.bb i {
+    border: 1px solid blue;
+    border-radius: 48%;
+    padding: 5px;
+}
+
+.gg {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+
+}
+
+.tt h1 {
+    font-size: 70px;
+}
+
+.dd h1 {
+    font-size: 70px;
+    color: gray;
+}
+
+.uch {
+    display: flex;
+    justify-content: center;
+}
+
+.bolim6 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6)), url(./8727eb9f7b1b334dbe49eaafe1968bc472c14fbf.jpg);
+    height: 563px;
+    width: 100%;
+}
+
+.ee {
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 800px;
+    padding: 60px;
+}
+
+.ee h1 {
+    font-size: 60px;
+}
+
+.son {
+    position: relative;
+    background-color: white;
+    width: 380px;
+    height: 235px;
+    border-radius: 20px;
+}
+
+.son img {
+    position: absolute;
+    top: -50px;
+    left: 55px;
+}
+
+.son3 {
+    padding-left: 50px;
+    font-size: 16px;
+}
+
+.son2 {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding: 30px;
+    font-size: 16px;
+}
+
+
+.i {
+    color: rgb(255, 217, 0);
+}
+
+.father {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    padding-top: 50px;
+}
+
+.ww input {
+    outline: none;
+    border: none;
+    font-size: 16px;
+    padding: 8px;
+    padding-left: 24px;
+    text-align: center;
+}
+
+.ww {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 130px;
+    border: 1px solid white;
+    height: 64px;
+    width: 544px;
+    margin-top: 30px;
+    border-radius: 56px;
+    background-color: white;
+    box-shadow: 5px 5px 50px gray;
+}
+
+
+.ww button {
+    width: 152px;
+    height: 48px;
+    border-radius: 72px;
+    background-color: rgb(0, 137, 168);
+}
+
+.man {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(236, 235, 235);
+    height: 360px;
+    width: 1120px;
+    border-radius: 25px;
+    margin: 200px;
+
+}
+
+.man img {
+    height: 360px;
+    width: 428px;
+    border-top-left-radius: 25px;
+    border-bottom-left-radius: 25px;
+}
+
+.xx {
+    text-align: center;
+    padding: 100px;
+}
+
+footer {
+    background-color: black;
+    width: 100%;
+    height: 432px;
+    color: white;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 50px;
+    color: white;
+}
+
+.aloqalar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.adds {
+    display: flex;
+    gap: 20px;
+}
+
+.adds a {
+    background-color: white;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+
+.adds i {
+    padding: 4px;
+    color: black;
+    font-size: 20px;
+}
+
+.social {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.tolov {
+    display: flex;
+}
+
+.oxri {
+    display: flex;
+    justify-content: center;
+    gap: 900px;
+}
+
+@media (max-width:450px) {
+    .bobokalon {
+        font-family: "Noto Serif", serif;
+        background-image: url("rasm.jpg");
+        width: 100%;
+        height: 100vh;
+        border: none;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .container {
+        width: 80%;
+        margin: auto;
+    }
+
+    header {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        color: white;
+    }
+
+    header h1 {
+        font-size: 25px;
+        margin-top: 5%;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: white;
+        font-size: 14px;
+    }
+
+    .b {
+        font-family: "Ubuntu", sans-serif;
+        background-color: white;
+        border-radius: 25px;
+        width: 100%; 
+        height: 80%; 
+    }
+
+    .d {
+        font-size: 18px;
+        padding: 5%;
+        text-align: center;
+    }
+
+    .doda {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 15%;
+        border: 1px solid black;
+        width: 70%;
+        height: 75%;
+        border-radius: 15px;
+        font-size: 10px;
+    }
+
+    .bola {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        font-size: 15px;
+
+    }
+
+    .bola i {
+        color: gray;
+        font-size: 15px;
+    }
+
+    .bolim {
+        text-align: center;
+        font-size: 20px;
+        margin-top: 10%;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-left: 0;
+    }
+
+    .bolim h1 {
+        margin-top: 5%;
+        font-size: 30px;
+    }
+
+    .pros {
+        box-shadow: 0px 0px 50px lightgray;
+        width: 80%;
+        height: 40%;
+        border-radius: 20px;
+        font-size: 16px;
+        margin-bottom: 5%;
+    }
+
+    .pros i {
+        background-color: lightblue;
+        border-radius: 10px;
+        color: blue;
+        width: 20%;
+        margin: 25px;
+        font-size: 25px;
+    }
+
+
+    .yozuv {
+        margin-top: 20%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        flex-direction: column;
+        width: 100%;
+        height: 100%;
+    }
+
+    .t {
+        margin-top: 10%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        place-items: center;
+        gap: 5%;
+        align-items: center;
+        width: 100%;
+    }
+
+    .partner {
+        display: flex;
+        flex-direction: column;
+        border-radius: 20px;
+        box-shadow: 0px 0px 50px lightgray;
+        width: 90%;
+        height: 10vh;
+        color: rgb(75, 74, 74);
+        font-size: 14px;
+    }
+
+    .partner img {
+        width: 30%;
+    }
+
+    .bolim2 h1 {
+        text-align: center;
+        font-size: 30px;
+
+    }
+}
